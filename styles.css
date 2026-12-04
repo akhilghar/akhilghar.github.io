@@ -689,6 +689,46 @@ body {
     margin: 6px 0 0;
 }
 
+.course-table-wrap {
+    overflow-x: auto;
+    margin: 18px 0 38px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    background: var(--surface);
+}
+
+.course-table {
+    width: 100%;
+    min-width: 560px;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.course-table th,
+.course-table td {
+    padding: 14px 18px;
+    border-bottom: 1px solid var(--border);
+}
+
+.course-table th {
+    background: var(--surface-2);
+    color: var(--text);
+    font-size: 0.92rem;
+    font-weight: 600;
+}
+
+.course-table td {
+    color: var(--text-muted);
+}
+
+.course-table tbody tr:last-child td {
+    border-bottom: 0;
+}
+
+.course-table tbody tr:hover {
+    background: var(--surface-2);
+}
+
 .page-kicker {
     margin-bottom: 8px;
     color: var(--link-accent);
